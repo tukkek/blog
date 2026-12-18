@@ -143,12 +143,5 @@ Due to its divisive nature all the shared spaces for my projects have a ban on p
 I believe gaming should be an escape from real-world problems and bring us all closer rather than drive us apart.
 
 # Links
-* Minim, my minimalistic rules-system, <https://github.com/tukkek/minim>
-* Easy Ido, <https://en.wikibooks.org/wiki/Easy_Ido>
-* Pause Giant AI Experiments, <https://futureoflife.org/open-letter/pause-giant-ai-experiments/>
-* Berlin Interpretation, <https://www.roguebasin.com/index.php/Berlin_Interpretation>
-* DCSS' philosophy, <https://github.com/crawl/crawl/blob/master/crawl-ref/docs/crawl_manual.rst#n-philosophy-pas-de-faq>
-* Feed Reader, <https://nodetics.com/feedbro/>
-
-# Credits
-See the [credits page](./credits).
+* [Links](./links)
+* [Credits](./credits)
