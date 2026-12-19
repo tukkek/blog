@@ -18,6 +18,3 @@ jekyll build --config flags/blog.yaml,flags/neocities.yaml
 neocities push docs/
 git restore docs/
 echo
-
-git status
-echo
