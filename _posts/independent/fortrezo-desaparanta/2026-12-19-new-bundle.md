@@ -5,4 +5,4 @@ Desert Cleaner is a game for Linux; Mac and Windows where your goal is to remove
 
 Try its demonstration and send Zaaif some love!
 
-https://store.steampowered.com/bundle/112455/Fortrezo_Desaparanta_x_Desert_Cleaner/
+<https://store.steampowered.com/bundle/112455/Fortrezo_Desaparanta_x_Desert_Cleaner/>
