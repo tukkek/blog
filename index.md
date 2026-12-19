@@ -1,3 +1,5 @@
+**New posts**: {% for p in site.posts limit:3 %} [{{ p.title }}]({{ p.path | remove_first: "_posts/" | split: "/" | pop | join: "/" | append: "/" |  relative_url }}#{{  p.title | downcase | replace: " ", "-" | replace: ".", "" }}) {% endfor %}
+
 # Tukkek's blog
 Hello, friends and foes!
 
