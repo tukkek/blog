@@ -1,4 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="/blog/feed.xml" rel="self" type="application/atom+xml" /><link href="/blog/" rel="alternate" type="text/html" /><updated>2026-12-19T11:37:20-03:00</updated><id>/blog/feed.xml</id><entry><title type="html">New Bundle</title><link href="/blog/2026/12/19/new-bundle.html" rel="alternate" type="text/html" title="New Bundle" /><published>2026-12-19T00:00:00-03:00</published><updated>2026-12-19T00:00:00-03:00</updated><id>/blog/2026/12/19/new-bundle</id><content type="html" xml:base="/blog/2026/12/19/new-bundle.html"><![CDATA[<h1 id="new-bundle">New bundle</h1>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="/blog/feed.xml" rel="self" type="application/atom+xml" /><link href="/blog/" rel="alternate" type="text/html" /><updated>2026-12-24T11:56:32-03:00</updated><id>/blog/feed.xml</id><entry><title type="html">Independent Worlds 2026</title><link href="/blog/2026/12/24/independent-worlds-2026.html" rel="alternate" type="text/html" title="Independent Worlds 2026" /><published>2026-12-24T00:00:00-03:00</published><updated>2026-12-24T00:00:00-03:00</updated><id>/blog/2026/12/24/independent-worlds-2026</id><content type="html" xml:base="/blog/2026/12/24/independent-worlds-2026.html"><![CDATA[<h1 id="independent-worlds-2026">Independent Worlds 2026</h1>
+<p><strong>Fortrezo Desaparanta</strong> and <strong>Stick Season</strong>  can now be bought as a discounted bundle on Steam! Cheers to Frostyy for the collaboration!</p>
+
+<p>Stick Season is a charming game for survivalists with great interface and difficulty options. A must try if you like Minecraft or Wayward!</p>
+
+<p>https://store.steampowered.com/bundle/116555/Independent_Worlds_2026/</p>]]></content><author><name></name></author><summary type="html"><![CDATA[Independent Worlds 2026 Fortrezo Desaparanta and Stick Season can now be bought as a discounted bundle on Steam! Cheers to Frostyy for the collaboration!]]></summary></entry><entry><title type="html">New Bundle</title><link href="/blog/2026/12/19/new-bundle.html" rel="alternate" type="text/html" title="New Bundle" /><published>2026-12-19T00:00:00-03:00</published><updated>2026-12-19T00:00:00-03:00</updated><id>/blog/2026/12/19/new-bundle</id><content type="html" xml:base="/blog/2026/12/19/new-bundle.html"><![CDATA[<h1 id="new-bundle">New bundle</h1>
 <p>Zaaif has contacted me and we have created a chill bundle with <strong>Fortrezo Desaparanta</strong> and <strong>Desert Cleaner</strong>!</p>
 
 <p>Desert Cleaner is a game for Linux; Mac and Windows where your goal is to remove every grain of sand from a desert with your friends!</p>
@@ -335,90 +340,4 @@
 
 <p>The lower community engagement (even the release post at our very own subreddit hasn’t received a single upvote) can be taken in several ways: gamers could have been interested in other things and news this weekend, could be bad luck, a general disinterest about Javelin as more potential players already know the game at this point or could even be the result of a more stable release – since part of the feedback with the last major release was bug reports which prompted a couple of minor follow-up releases. I guess it’ll be a matter of seeing how the next campaigns go – but the similar number of downloads and the nice feedback that came out here and there goes to show the game is still doing well enough by my standards!</p>
 
-<p>If you’ve waited this far to share your opinion on Javelin 1.6 let us know what you think in a comment! Thanks to all who downloaded the game and also to the people who shared their negative and positive opinions! I’ll be working on a few of your ideas soon – from new locations and game commands to screen changes and mouse support that will hopefully make the game more friendly and dynamic in the future! See you all on the next release!</p>]]></content><author><name></name></author><summary type="html"><![CDATA[1.6 release Over the past 3 days since last Friday I’ve been engaging with the community and promoting Javelin 1.6! This has been a pretty tame release cycle – even if that doesn’t mean the reception wasn’t good!]]></summary></entry><entry><title type="html">Come Hither</title><link href="/blog/2016/07/15/come-hither.html" rel="alternate" type="text/html" title="Come Hither" /><published>2016-07-15T00:00:00-03:00</published><updated>2016-07-15T00:00:00-03:00</updated><id>/blog/2016/07/15/come-hither</id><content type="html" xml:base="/blog/2016/07/15/come-hither.html"><![CDATA[<h1 id="come-hither">Come hither</h1>
-<p><img src="./2016-07-15-world2.png" alt="image" /></p>
-
-<p><em>Greetings weary traveler!</em> <strong>Javelin</strong> is a free and open-source strategy RPG game written in <a href="https://www.java.com/en/about/">Java</a>, based on open-gaming rules – similarly to Dungeons and Dragons (versions 3.0 and 3.5) and its successor <a href="http://paizo.com/pathfinderRPG">Pathfinder</a>. It draws heavy inspiration from many other video games, from <a href="http://store.steampowered.com/app/215930/">Jagged Alliance</a> and <a href="https://crawl.develz.org">Dungeon Crawl Stone Soup</a> to Pokémon and the Dragon Quest series.</p>
-
-<p>Javelin is dedicated to all gamers and RPG players out there, we hope you enjoy it!</p>
-
-<p><strong><a href="https://github.com/tukkek/javelin/releases/download/1.6/javelin.zip">Click here to download the game</a></strong></p>
-
-<p><img src="./2016-07-15-battle2.png" alt="image" /></p>
-
-<h1 id="start-playing">Start playing</h1>
-<p>You need to have <a href="https://java.com/en/download/">Java</a> (8 or newer) installed. Download the game from the link above and extract the zipped file.</p>
-
-<p>If you are running Windows (or most modern systems), double-click <em>javelin.jar</em> to run the game. For older operating systems you can try launching <em>javelin.bat</em> instead (however this method may show you a security warning on modern systems). Alternatively, you can manually run the command <em>java -jar javelin.jar</em> from the command line.</p>
-
-<p>For help on playing check out the in-game guides. To find out their keys press h on the world screen.</p>
-
-<p>The default settings should be fine for most modern computers but you can press o during the game to configure the settings (such as the computer player’s thinking time). If the game is slow for you try reducing the value of <em>ai.maxthreads</em> – you can start up from 1 to see which value works best for your computer, or let the in-game system notice slowdowns and help you through the automated configuration tools.</p>
-
-<h1 id="links">Links</h1>
-<p>Your feedback is much appreciated! We have <a href="https://discord.gg/Eh6SxsV">a Discord</a> or you can contact me directly at <a href="mailto:javelinrl@gmail.com">javelinrl@gmail.com</a>. Check the <a href="https://github.com/tukkek/javelin/tree/master/doc/">manual</a> too!</p>
-
-<p>You can find the Java source-code at <a href="https://github.com/tukkek/javelin">GitHub</a> and the change-log <a href="https://github.com/tukkek/javelin/blob/master/doc/CHANGELOG.txt">here</a>.</p>
-
-<p><a href="https://www.radiorivendell.com/">Radio Rivendell</a> and <a href="http://www.rpgamers.net/radio/">RPGN radio</a> are awesome online radios and can be used as soundtrack for the game!</p>
-
-<p>Don’t forget to subscribe to this website’s <a href="../../feed.xml">news feed</a> to keep up with news!</p>
-
-<p>For more information on Javelin’s development and testing check out our <a href="https://github.com/tukkek/javelin/wiki/">wiki</a>.</p>
-
-<h1 id="open-gaming">Open gaming</h1>
-
-<p>A good portion of the d20 system material was made available by Wizards of the Coast in a copyleft license known as the <a href="https://en.wikipedia.org/wiki/Open_Game_License">Open Game License</a>, enabling other parties to use the world-famous rules on their own projects. Javelin relies on this and related OGL sources as a true-and-tested framework to offer old-school hack’n’slash similar to other classic titles.</p>
-
-<p>Javelin isn’t technically a d20 product but a variant open-gaming system. This is a necessity in order to keep the AI fast, to offer a more video-game-friendly ruleset and to be able to introduce rules progressively and selectively as the game evolves. However, classic RPGs and open-gaming products have been a heavy inspiration from the very start, so people familiar with those will fit right in! The game also tries to be as intuitive as possible so that newcomers don’t need to learn any previously existing rules in order to enjoy Javelin.</p>
-
-<h1 id="rogue-like">Rogue-like</h1>
-<p>Roguelikes are a genre of RPG video games that feature higher difficulty, permanent death, turn-based combat, high randomization, procedural level generation and long gameplay that can extend for dozens of hours for a single game – among many other common features.</p>
-
-<p>The purists out there would call Javelin a roguelike-like. Javelin shares features with most traditional roguelikes such as the original Rogue and also newer ones like <a href="http://www.desktopdungeons.net/media/">Desktop Dungeons</a>. In the end you could say it lands somewhere between roguelikes and classic RPG titles like Ultima or Wizardry.</p>
-
-<h1 id="squad-based-tactics">Squad-based tactics</h1>
-<p>The main reason towards the development of Javelin is that there were no decent roguelikes that enabled a team-based approach. Of course allies have often been present in roguelikes, sometimes through the use of summoning magic but these are often clumsy to play with since almost every game is designed around the idea of a lone hero. In Javelin it is the other way around: you are allowed to play one-man squads but that is not really the focus.</p>
-
-<p>We hope that by designing the game this way it offers a more intense roguelike experience since the number of possible tactical scenarios rises exponentially with the concept of having a party instead of a single character throughout the entire game.</p>
-
-<p>The player is also capable of a good deal of freedom when leveling up party members, much like in Final Fantasy Tactics. This promotes creating a team that can work well together from a strategic point of view.</p>
-
-<p>As mentioned before, Javelin’s combat is based on action points (AP) instead of traditional turns. This has been used in games like Fallout 1 and 2 and <a href="http://ufoai.org/">UFO: Alien Invasion</a> and tends to make the game more dynamic.</p>
-
-<h1 id="strategy">Strategy</h1>
-<p>Besides the traditional strategy elements present in most RPGs, like leveling up characters and inventory management Javelin also offers since version 1.3 many elements of turn-based strategy games, such as city building, army creation and enemy factions (that are featured in games like <a href="https://en.wikipedia.org/wiki/Master_of_Magic">Master of Magic</a> and the <a href="https://en.wikipedia.org/wiki/Civilization_%28series%29">Civilization</a> series) and overworld locations that can be explored, conquered and used for their strategic value (like those featured in the <a href="https://en.wikipedia.org/wiki/Heroes_of_Might_and_Magic">Heroes Of Might And Magic</a> series).</p>
-
-<p>These further distance the game from traditional roguelikes, which focus mostly on dungeon crawling and tactical thinking, leaving strategy mostly at the background by way of character building (choosing the right class, abilities and equipment for a specific type of gameplay). Measures have been taken though to permit non-strategic play as much as possible, allowing players who aren’t interested in this to enjoy the game as well – ranging from having automatic city building turned on by default to allowing the game to be played by a single unit instead of squads or armies. Catering to both styles is easier said than done though so it will be a matter of fine-tuning based on player feedback as time goes by.</p>
-
-<p>A few more reasons for the development of the strategic features were to promote exploration and discovery, which are centerpieces of roguelikes; create a more complex game world so as to raise the number of possible scenarios and dynamics every time a new game is started; and to include static checkpoints throughout the game (including the enemy factions that grow in power with time), in opposition to the scaled random encounters. Early Javelin releases featured only scaled encounters by way of the terrain (as explained in the “how to play” in-game guide) – allowing the player to choose the difficulty based on preference and current party power. Scaling however is <a href="http://darrennix.com/rpgs-need-an-autoscaling-off-switch">often criticized</a> by hardcore gamers as a manner of “dumbing down” games and taking players by the hand instead of giving them freedom of choice in a complex, organic world. Hopefully the way Javelin is designed now makes the most out of both of these approaches to RPG world building.</p>
-
-<h1 id="artificial-intelligence">Artificial intelligence</h1>
-<p>Unlike almost every video game out there Javelin doesn’t rely on heuristics to determine computer behavior during battles but instead implements a <a href="http://web.cs.ucla.edu/~rosen/161/notes/alphabeta.html">minimax decision tree</a> – which is a much more sophisticated sort of AI. This means that the computer player can make decisions on its own, based only on the current state of the game, without being taught anything besides a simple analysis of how well it is doing and what possible moves it can make at a given situation.</p>
-
-<p>Unfortunately though this requires a lot more processing power than common <em>AIs</em>. The current AI is already a decent opponent but this is an area that needs constant optimization so improvements can be expected in the future.</p>
-
-<h1 id="the-future">The future</h1>
-<p>Javelin 1.0 is released as a finished, stand-alone game but newer versions are already planned. 2.0 will modernize the user interface to overcome its current limitations. The highlight of 3.0 will be multiplayer modes over the Internet. Besides these major goals you can also expect more content (monsters, abilities, spells, items…) to be added along the way.</p>
-
-<p>If you like the game and want to be a part of the project let us know at <a href="mailto:javelinrl@gmail.com">javelinrl@gmail.com</a>! We are always looking for pixel artists of any skill level – <a href="https://github.com/tukkek/javelin/wiki/Contributing-art">more information here</a>!</p>
-
-<h1 id="credits">Credits</h1>
-<p>A few projects were fundamental in making this effort possible:</p>
-
-<ul>
-  <li>John H. Kim’s <a href="http://www.darkshire.net/jhkim/rpg/srd/monsters/index.html">XML SRD Monster Data</a> (licensed under the OGL)</li>
-  <li><a href="http://www.d20srd.org/index.htm">The Hypertext d20 SRD</a> and <a href="http://d20pfsrd.com/">d20pfsrd.com</a> for easy reference</li>
-  <li>The game <a href="http://tyrant.sourceforge.net/play.html">Tyrant</a>, used as the initial code-base</li>
-  <li>Dungeon Crawl Stone Soup for its excellent <a href="https://github.com/crawl/crawl/blob/master/crawl-ref/docs/crawl_manual.rst#n-philosophy-pas-de-faq">philosophy</a></li>
-</ul>
-
-<p>The biggest thanks goes to Craig “Upper Krust” Cochrane for his work on the <em>Challenging Challenge Ratings</em> system – which he kindly permitted Javelin to use and redistribute (see the <code class="language-plaintext highlighter-rouge">doc/</code> directory). He is nothing short of a genius so check out his company <a href="http://eternitypublishing.wordpress.com/">Eternity Publishing</a> and his d20 epic-level bestiary, the <a href="http://www.rpgnow.com/browse/pub/126/Eternity-Publishing">Immortal’s Handbook</a>!</p>
-
-<h2 id="licensing">Licensing</h2>
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Copyright (C) 2015 Alex Henry
-
-This program is free software; you can redistribute it and/or modify it under the terms of the [GNU General Public License version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html#SEC1) as published by the Free Software Foundation.
-</code></pre></div></div>
-
-<p>A copy of of the full license text is available under the <a href="https://github.com/tukkek/javelin/tree/master/doc/"><code class="language-plaintext highlighter-rouge">doc</code></a> directory. The d20 System Reference Document is licensed under the <a href="http://www.wizards.com/default.asp?x=d20/oglfaq/20040123f">Open Game License</a>. Both are included in the ‘doc’ directory.</p>]]></content><author><name></name></author><summary type="html"><![CDATA[Come hither]]></summary></entry></feed>
+<p>If you’ve waited this far to share your opinion on Javelin 1.6 let us know what you think in a comment! Thanks to all who downloaded the game and also to the people who shared their negative and positive opinions! I’ll be working on a few of your ideas soon – from new locations and game commands to screen changes and mouse support that will hopefully make the game more friendly and dynamic in the future! See you all on the next release!</p>]]></content><author><name></name></author><summary type="html"><![CDATA[1.6 release Over the past 3 days since last Friday I’ve been engaging with the community and promoting Javelin 1.6! This has been a pretty tame release cycle – even if that doesn’t mean the reception wasn’t good!]]></summary></entry></feed>
