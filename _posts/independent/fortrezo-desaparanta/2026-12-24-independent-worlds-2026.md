@@ -3,4 +3,4 @@
 
 Stick Season is a charming game for survivalists with great interface and difficulty options. A must try if you like Minecraft or Wayward!
 
-https://store.steampowered.com/bundle/116555/Independent_Worlds_2026/
+<https://store.steampowered.com/bundle/116555/Independent_Worlds_2026/>
